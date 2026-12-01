@@ -14,7 +14,7 @@
 </header>
 
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 15.11.2026 • Son güncelleme: 15.11.2026</p>
+<p class="meta">Yürürlük tarihi: 15.11.2026 • Son güncelleme: 02.12.2026</p>
 
 <h2>1. Biz kimiz</h2>
 <p>Bagstion ("Oyun") mobil oyununu mRS Studio ("biz") geliştirir ve yayımlar. Kişisel verileriniz bakımından veri sorumlusu biziz.</p>
@@ -24,6 +24,7 @@
 <ul>
 	<li>Oyunu oynamak için hesap açmanız gerekmez. Adınızı, e-posta adresinizi, telefon numaranızı ya da konumunuzu <strong>toplamayız</strong>.</li>
 	<li>Oyun ilerlemeniz <strong>cihazınızda</strong> saklanır. Google Play Games'te oturum açtıysanız, telefon değiştirdiğinizde kaybolmasın diye bir kopyası <strong>Google Play Games kayıt alanınıza</strong> yedeklenir (bkz. 3.2).</li>
+	<li><em>Hayalet Arenası</em>'nı açarsanız takma adınız ve oyun dizilişiniz, rastgele bir oyuncu kimliğiyle Google Firebase'e yüklenir ve diğer oyunculara gösterilir (bkz. 3.2c).</li>
 	<li>Çökme raporları ve oyun analitiği <strong>isteğe bağlıdır</strong>. İlk açılışta size sorulur ve izin vermezseniz hiçbir veri gönderilmez. Kararınızı istediğiniz zaman <em>Ayarlar</em> ekranından değiştirebilirsiniz.</li>
 	<li>Verilerinizi satmayız.</li>
 </ul>
@@ -41,6 +42,16 @@
 	<li>Bulut kayıt olaylarını (yedeklendi, geri yüklendi, hata) yalnızca analitiğe onay verdiyseniz analitiğe göndeririz.</li>
 </ul>
 <p>Bağlantıyı ve yedeğin durumunu <em>Ayarlar → Google Play Games</em> bölümünden görebilir, "Şimdi yedekle" ve "Buluttan yükle" işlemlerini oradan yapabilirsiniz. Bu hizmet Google LLC / Google Ireland Ltd. tarafından sağlanır ve Google'ın hizmet şartları ile gizlilik politikasına tabidir.</p>
+
+<h3>3.2c Hayalet Arenası, haftalık lig ve davet (isteğe bağlı) — Google Firebase</h3>
+<p>Oyundaki <em>Hayalet Arenası</em>'nı <strong>ilk kez açtığınızda</strong> oyun Google Firebase'e bağlanır. O ana kadar hiçbir bağlantı kurulmaz. Arena'yı hiç açmazsanız bu bölümdeki veriler oluşmaz.</p>
+<ul>
+	<li><strong>Kimlik:</strong> Firebase Anonim Kimlik Doğrulama bu kurulum için rastgele bir oyuncu kimliği üretir. Hesap, ad, e-posta, telefon ya da Google hesabı kullanılmaz.</li>
+	<li><strong>Yüklenen oyun verisi:</strong> seçtiğiniz (ya da oyunun ürettiği) <strong>takma ad</strong>; "hayalet" dizilişiniz (kuşandığınız silahlar, kart seviyeleri, elementleri, hasar/hız değerleri, sur/zırh/hazine seviyeleri, güç puanı, lig sancağı); haftalık lig puanınız (en iyi düello puanları ve Sonsuz Zindan haftalık rekoru); davet kodunuz, kaç bölüm bitirdiğiniz, oyunun en son açıldığı gün; sizi kimin davet ettiği ve geri çağırma kayıtları (rastgele kimliklerle). Bir <strong>klana</strong> katılırsanız ya da klan kurarsanız: klanın adı ve arması, üye yuvanız, haftalık klan puanınız (oynadığınız dalga ve yendiğiniz boss sayısından), seçtiğiniz hazır tepki ve son oynama gününüz. <strong>Hayalet Yarışı</strong> oynarsanız: haftanın en iyi yarış seferinizin kısa izi (her dalganın bittiği savaş süresi, kalan sur yüzdesi ve öldürme sayısı; en çok 150 dalga). Bir oyuncunun hayaletine ya da izine maç yaptığınızda o oyuncuya bir <strong>savunma kaydı</strong> bırakılır (takma adınız, maç türü, sonuç ve dalga/sur sayıları).</li>
+	<li><strong>Kim görür:</strong> takma adınız, dizilişiniz, güç puanınız, sancağınız ve lig puanınız diğer oyunculara gösterilir (rakip ve lig listeleri). Yarış iziniz diğer oyunculara rakip olarak (takma adınızla) gösterilir; savunma kayıtlarını yalnız kaydın sahibi görür. Klan adı ve arması herkese, klan üye listesi (takma ad, haftalık katkı, tepki, son oynama günü) Arena'yı açan diğer oyunculara görünür. Klanlarda sohbet yoktur, yalnız önceden tanımlı kısa tepkiler vardır. Arkadaş eklediğiniz oyuncular son oynadığınız günü görür. Gerçek kimliğinize dair hiçbir şey paylaşılmaz.</li>
+	<li><strong>Takma ad ve klan adı:</strong> küfür ve taklit içeren adlar reddedilir. Takma adınıza kişisel bilgi (gerçek ad, telefon vb.) yazmayın.</li>
+	<li>Veriler Google Cloud Firestore'da, AB'deki veri merkezinde tutulur. Bu hizmet Google LLC / Google Ireland Ltd. tarafından sağlanır.</li>
+</ul>
 
 <h3>3.2b Çökme raporları (isteğe bağlı) — Sentry</h3>
 <p>Onay verirseniz, oyun çöktüğünde ya da bir hata oluştuğunda hatayı bulup düzeltebilmemiz için bir rapor gönderilir. Rapor şunları içerir:</p>
@@ -87,17 +98,19 @@
 	<tr><td>Reklam</td><td>Ödüllü reklam göstermek; izin varsa kişiselleştirmek</td><td>Kişiselleştirilmiş reklamlar için açık rıza; kişiselleştirilmemiş reklamlar için ücretsiz oyunun sunulmasına ilişkin meşru menfaat</td></tr>
 	<tr><td>Satın alma kayıtları</td><td>Satın alınan ürünü teslim etmek, yasal yükümlülükler</td><td>Sözleşmenin ifası ve hukuki yükümlülük (KVKK md. 5/2-c, ç; GDPR md. 6(1)(b), (c))</td></tr>
 	<tr><td>Bulut kayıt (Google Play Games)</td><td>İlerlemenizi cihazlar arasında yedeklemek ve geri yüklemek</td><td>Talep ettiğiniz özelliği sunmak: sözleşmenin ifası (KVKK md. 5/2-c; GDPR md. 6(1)(b))</td></tr>
+	<tr><td>Hayalet Arenası, lig, davet (Google Firebase)</td><td>Diğer oyuncuların dizilişlerine karşı düello, haftalık lig sıralaması, davet ve geri çağırma ödülleri</td><td>Kullandığınız özelliği sunmak: sözleşmenin ifası (KVKK md. 5/2-c; GDPR md. 6(1)(b))</td></tr>
 	<tr><td>E-posta yazışmaları</td><td>Taleplerinizi yanıtlamak</td><td>Meşru menfaat / talebinizin yerine getirilmesi (KVKK md. 5/2-f; GDPR md. 6(1)(f))</td></tr>
 </table></div>
 
 <h2>5. Yurt dışına aktarım</h2>
-<p>Sentry (ABD; veriler AB'de barındırılır), GameAnalytics (Danimarka/AB) Google Play Games bulut kayıt ve ileride diğer Google (ABD) hizmetleri, verilerin Türkiye dışına aktarılması anlamına gelir. Bu aktarımı KVKK md. 9 kapsamında, oyundaki onay ekranında verdiğiniz açık rızaya ya da sağlayıcılarla yapılan standart sözleşmelere dayanarak yaparız.</p>
+<p>Sentry (ABD; veriler AB'de barındırılır), GameAnalytics (Danimarka/AB), Google Firebase (Hayalet Arenası; veriler AB'de barındırılır), Google Play Games bulut kayıt ve ileride diğer Google (ABD) hizmetleri, verilerin Türkiye dışına aktarılması anlamına gelir. Bu aktarımı KVKK md. 9 kapsamında, oyundaki onay ekranında verdiğiniz açık rızaya ya da sağlayıcılarla yapılan standart sözleşmelere dayanarak yaparız.</p>
 
 <h2>6. Saklama süreleri</h2>
 <div class="table-wrap"><table>
 	<tr><th>Veri</th><th>Süre</th></tr>
 	<tr><td>Cihazdaki oyun verileri</td><td>Uygulamayı silene ya da ilerlemeyi sıfırlayana kadar</td></tr>
 	<tr><td>Bulut kayıt kopyası (Google Play Games)</td><td>Siz silene kadar. Play Games ya da Google hesabı ayarlarınızdan silebilirsiniz (bkz. <a href="veri-silme.html">Veri Silme</a>)</td></tr>
+	<tr><td>Hayalet Arenası verileri (Google Firebase)</td><td>Dizilişiniz ve profiliniz Arena'yı kullandığınız sürece güncellenir; haftalık lig listeleri en fazla sonra silinir. Silme talebi: <a href="veri-silme.html">Veri Silme</a> 1c</td></tr>
 	<tr><td>Çökme raporları (Sentry)</td><td>En fazla 90 gün, ardından otomatik silinir</td></tr>
 	<tr><td>Analitik ham olaylar (GameAnalytics)</td><td>En fazla GameAnalytics'in <a href="https://gameanalytics.com/privacy">gizlilik politikasında</a> belirtilen süre boyunca. Kişiyle ilişkilendirilemeyen toplu istatistikler daha uzun tutulabilir</td></tr>
 	<tr><td>E-posta yazışmaları</td><td>Talep kapandıktan sonra 2 yıl</td></tr>
@@ -131,7 +144,7 @@
 <ul>
 	<li>Sentry: <a href="https://sentry.io/privacy/">sentry.io/privacy</a></li>
 	<li>GameAnalytics: <a href="https://gameanalytics.com/privacy">gameanalytics.com/privacy</a></li>
-	<li>Google (AdMob, Play): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+	<li>Google (AdMob, Play, Firebase): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
 </ul>
 
 <footer>Bagstion • mRS Studio • bagstion.destek@gmail.com</footer>
